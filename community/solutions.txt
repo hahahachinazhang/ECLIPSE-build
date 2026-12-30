@@ -1,0 +1,2 @@
+# Solutions of trials that players have sent in. docs/modes.md, "The ranking", says how this file becomes the list in the game.
+# One solution each: the player's name, then the text they copied from the game. An empty line between them.
